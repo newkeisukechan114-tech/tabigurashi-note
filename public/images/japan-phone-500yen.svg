@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 400" role="img" aria-label="日本でのスマホの使い方。電話番号とSMSはpovo2.0で、基本料0円。データ通信は日本用のeSIMを1日ずつ買い、0.5GBで1日13〜15円。合わせて月500円以下">
+<style>text{font-family:"Hiragino Sans","Noto Sans JP","Noto Sans CJK JP","Yu Gothic","Meiryo",sans-serif;fill:#2b2b2b}.sub{fill:#5f5f5f}.w{fill:#fff}</style>
+<rect width="340" height="400" fill="#fff"/>
+<text x="12" y="26" font-size="16" font-weight="700">スマホ1台に、2つの回線</text>
+<text x="12" y="47" font-size="13" class="sub">私が日本で使っている組み合わせ</text>
+<rect x="12" y="64" width="316" height="112" rx="14" fill="#e5f0ed" stroke="#2e6f6a"/>
+<rect x="24" y="76" width="64" height="26" rx="13" fill="#2e6f6a"/><text x="56" y="94" font-size="13" font-weight="700" text-anchor="middle" class="w">回線1</text>
+<text x="100" y="95" font-size="15" font-weight="700">povo2.0（電話番号）</text>
+<text x="24" y="126" font-size="13">・電話を受ける、SMSを受け取る：無料</text>
+<text x="24" y="148" font-size="13">・基本料：0円</text>
+<text x="24" y="168" font-size="12" class="sub">※180日ごとに有料トッピングが必要</text>
+<text x="170" y="204" font-size="26" font-weight="700" text-anchor="middle" style="fill:#2e6f6a">＋</text>
+<rect x="12" y="216" width="316" height="96" rx="14" fill="#e5f0ed" stroke="#2e6f6a"/>
+<rect x="24" y="228" width="64" height="26" rx="13" fill="#2e6f6a"/><text x="56" y="246" font-size="13" font-weight="700" text-anchor="middle" class="w">回線2</text>
+<text x="100" y="247" font-size="15" font-weight="700">日本用eSIM（データ）</text>
+<text x="24" y="278" font-size="13">・1日0.5GB：13〜15円</text>
+<text x="24" y="300" font-size="13">・使う日だけ、1日ずつ買う</text>
+<rect x="12" y="328" width="316" height="58" rx="14" fill="#fbece8" stroke="#c8553d"/>
+<text x="170" y="352" font-size="13" text-anchor="middle">合わせて</text>
+<text x="170" y="376" font-size="18" font-weight="700" text-anchor="middle" style="fill:#c8553d">月500円以下</text>
+</svg>
