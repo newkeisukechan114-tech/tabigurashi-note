@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 250" role="img" aria-label="日本用eSIMの1日の数え方。日付ではなく、使い始めてから24時間で1日。たとえば朝8時に使い始めたら、翌朝8時まで使える。0.5GBを使い切ると、速度が256kbpsに下がる">
+<style>text{font-family:"Hiragino Sans","Noto Sans JP","Noto Sans CJK JP","Yu Gothic","Meiryo",sans-serif;fill:#2b2b2b}.sub{fill:#5f5f5f}.w{fill:#fff}</style>
+<rect width="340" height="250" fill="#fff"/>
+<text x="12" y="26" font-size="16" font-weight="700">「1日」の数え方</text>
+<text x="12" y="47" font-size="13" class="sub">日付ではなく、使い始めてから24時間</text>
+<text x="40" y="84" font-size="12" text-anchor="middle" class="sub">当日</text>
+<text x="170" y="84" font-size="12" text-anchor="middle" class="sub">0時</text>
+<text x="300" y="84" font-size="12" text-anchor="middle" class="sub">翌日</text>
+<line x1="170" y1="90" x2="170" y2="140" stroke="#c9bfae" stroke-dasharray="3 3"/>
+<rect x="40" y="98" width="260" height="34" rx="8" fill="#2e6f6a"/>
+<text x="170" y="120" font-size="13.5" font-weight="700" text-anchor="middle" class="w">この24時間が「1日分」</text>
+<circle cx="40" cy="115" r="6" fill="#fff" stroke="#2e6f6a" stroke-width="3"/>
+<circle cx="300" cy="115" r="6" fill="#fff" stroke="#2e6f6a" stroke-width="3"/>
+<text x="40" y="158" font-size="13" font-weight="700" text-anchor="middle">朝8時</text>
+<text x="40" y="176" font-size="11.5" text-anchor="middle" class="sub">使い始め</text>
+<text x="300" y="158" font-size="13" font-weight="700" text-anchor="middle">翌朝8時</text>
+<text x="300" y="176" font-size="11.5" text-anchor="middle" class="sub">ここまで使える</text>
+<rect x="12" y="196" width="316" height="42" rx="10" fill="#faf7f2" stroke="#e7e0d4"/>
+<text x="170" y="222" font-size="12.5" text-anchor="middle">0.5GBを使い切ると、速度が256kbpsに下がる</text>
+</svg>
