@@ -4,7 +4,7 @@ description: "世界一周で、海外eSIMを1日ずつ買っていた経験か�
 category: prepare
 publishedAt: 2026-11-28
 pr: false
-draft: true
+draft: false
 ---
 
 世界一周から帰ってきて、約3か月。私は今、<strong>スマホ代を月500円以下</strong>にしています。
